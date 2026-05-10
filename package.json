@@ -1,0 +1,17 @@
+{
+  "name": "student-devops-app",
+  "version": "1.0.0",
+  "description": "Simple Express app for CSEB5143 DevOps Class Project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "build": "echo 'Build complete'",
+    "test": "echo 'No tests implemented' && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
